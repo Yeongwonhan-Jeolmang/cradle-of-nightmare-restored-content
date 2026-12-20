@@ -42,6 +42,26 @@ This replaces the whole scripts file, so it can't be combined with another ready
 
 Leave the two restored maps first (a save made inside one of them can't be loaded without the mod). Then put your backed-up `Scripts.rvdata2` back (or delete the script's slot in the editor), and delete the four files. The two items read as blank again.
 
+## Safety and game updates
+
+The mod changes nothing the current game uses: the two maps (450 and 453), the two items and the two story flags it needs were all left empty by the update.
+
+After a game update it checks again every time the game starts, and leaves out whatever the update has taken over or changed instead of overwriting it:
+
+| If an update... | then |
+|---|---|
+| uses map 450 or 453 | that restored map stays out |
+| uses item 367 or armor 423 | the whole Red Trial quest stays out (its events use those numbers) |
+| changes the sheep's corner of the Small Cemetery | the sheep and the passage stay out |
+| changes the Battlegrounds door | the door is left as the game has it |
+
+So the game always runs as the update made it; at worst a restored part is missing until the mod is updated.
+
+What an update can undo:
+
+- **The script itself.** Updates usually ship a new `Data\Scripts.rvdata2`, which removes the script along with it. Add it again in the editor. The ready-made `Scripts.rvdata2` from this repository is built from version 3.0.0's scripts: **don't copy it over a newer version's** (it would put the old scripts back); wait for it to be rebuilt.
+- **The four files**, if you install the update into a fresh folder: copy `Data` and `Graphics` in again.
+
 ## License
 
 [MIT](LICENSE)
