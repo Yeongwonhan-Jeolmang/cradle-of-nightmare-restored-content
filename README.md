@@ -36,7 +36,7 @@ This replaces the whole scripts file, so it can't be combined with another ready
 2. Right-click **Main** → **Insert**, name the new slot `Restored Content`, and paste the whole of [`RestoredContent.rb`](RestoredContent.rb) into it.
 3. Click **OK**, save (Ctrl+S) and start the game from `Game.exe`.
 
-**Pictures and music:** apart from the Red Trial sprite above, the restored maps use the game's own `乐晴5`, `!Flame原版`, `!Crystal`, `!标记2`, `$铁自动门3` and `各区域默认素材小部件` characters, and the `甘茶-月の小舟` and `01_scared` music and `217161__taira-komori__horror_zone02` sound. If an update ever deletes one, that character or sound is simply missing.
+**Pictures and music:** apart from the Red Trial sprite above, the restored maps use the game's own `乐晴5`, `!Flame原版`, `!Crystal`, `!标记2`, `$铁自动门3` and `各区域默认素材小部件` characters, and the `甘茶-月の小舟` and `01_scared` music and `217161__taira-komori__horror_zone02` sound.
 
 ## Uninstall
 
